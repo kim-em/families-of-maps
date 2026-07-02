@@ -342,7 +342,8 @@ number := false
 $`\operatorname{conv}(\sigma_\ell)` for some feasible $`\ell`._ This has two parts.
 
 
-_Optimal implies covering._ The Lean development proves this direction first:
+_Optimal implies covering_ (the Lean development proves this direction first).
+Let $`\ell` be feasible and maximize the value at $`x`;
 suppose toward a contradiction $`x \notin \operatorname{conv}(\sigma_\ell)`. Separate:
 there is a linear $`\psi` and $`u \in \mathbb R` with $`\psi < u` on
 $`\operatorname{conv}(\sigma_\ell)` and $`\psi(x) > u`. For small $`s > 0`, the tilted

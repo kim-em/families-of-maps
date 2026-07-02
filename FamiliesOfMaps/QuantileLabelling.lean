@@ -500,7 +500,7 @@ straddled vertex can be taken $`\ne v_{\max}`.
 
 _Claim: distinct $`\alpha \ne \beta` in $`A` straddle distinct vertices._ The points of
 $`D` are vertices of a common face of $`K`, hence pairwise within $`\varepsilon`; by the
-
+Lipschitz bound, for each fixed $`v` the values
 $`\mathrm{cum}_\sigma(W_{\sigma,\cdot}(q), v)`, $`q \in D`, all lie in an interval of
 length $`\le C\varepsilon`. If $`\alpha` straddles $`v`, then $`t_\alpha` lies in the
 interval $`\bigl(\min_{q\in D} \mathrm{cum}_\sigma(W_{\sigma,\cdot}(q),v),\; \max_{q\in D}\mathrm{cum}_\sigma(W_{\sigma,\cdot}(q),v)\bigr]`, of length
@@ -508,6 +508,7 @@ $`\le C\varepsilon`. If $`\beta \ne \alpha` straddled the same $`v`, then
 $`|t_\alpha - t_\beta| \le C\varepsilon < \mathrm{gap}`, contradicting the threshold
 separation.
 
+So $`\alpha \mapsto (\text{a straddled vertex})` injects $`A` into
 $`\sigma \smallsetminus \{v_{\max}\}`, giving
 $`|A| \le |\sigma| - 1 \le k`, since a face of a subdivision in $`\mathbb R^k`, being
 affinely independent, has at most $`k+1` vertices. This proves (L3), completing the
@@ -746,6 +747,6 @@ end Submission
 ```
 
 
-This proves (L1)–(L3), completing the admissible labelling family, hence (via
-the {ref "realization"}[realization chapter]) Theorem 3.4, hence Theorem A.
-$`\blacksquare`
+The theorem `quantile_labellings_exist` above packages exactly the admissible
+family (L1)–(L3); fed through the affine realization of the
+{ref "realization"}[realization chapter], it yields Theorem 3.4.
