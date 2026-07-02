@@ -52,3 +52,14 @@ Apache 2.0. The Lean proof is © its author, Lorenzo Luccioli, released under
 Apache 2.0 as part of the Lean proving benchmark.
 
 🤖 Site prepared with Claude Code.
+
+## Regenerating chapters
+
+The literate chapters were assembled from the compact specs in `specs/` by the
+`assemble.py` / `convert_md.py` helpers of the `verso-parallel-text` skill
+(see <https://github.com/kim-em/.claude>, `skills/verso-parallel-text/`):
+
+```
+convert_md.py original/informal-proof.md /tmp/converted.md
+assemble.py specs/<Chapter>.spec FamiliesOfMaps/<Chapter>.lean --repo . --md /tmp/converted.md
+```
