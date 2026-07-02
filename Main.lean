@@ -192,12 +192,11 @@ input[type='search']:focus {
   color: #666;
   margin-bottom: 1.2rem;
 }
-.titlepage + p,
-.titlepage ~ p {
+.titlepage p {
   max-width: 38rem;
   margin-left: auto;
   margin-right: auto;
-  text-align: center;
+  text-align: left;
   color: #444;
   line-height: 1.6;
 }
